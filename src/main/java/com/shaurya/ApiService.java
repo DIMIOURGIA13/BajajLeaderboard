@@ -15,7 +15,7 @@ import java.util.Map;
 public class ApiService {
 
     private static final int MAX_RETRIES = 3;
-    private static final long RETRY_DELAY_MS = 3000;
+    private static final long RETRY_DELAY_MS = 6000;
 
     private final HttpClient httpClient;
     private final Gson gson;
